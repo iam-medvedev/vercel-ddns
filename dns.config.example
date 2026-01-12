@@ -3,8 +3,9 @@
 # Get the token from https://vercel.com/account/tokens
 VERCEL_TOKEN=""
 
-# Domain name (e.g. example.com)
-DOMAIN_NAME=""
-
-# Subdomain to update (note: use an empty string for the root record)
-SUBDOMAIN=""
+# Comma-separated list of full domains (with or without subdomains)
+# Examples:
+#   "example.com"
+#   "api.example.com, www.example.com"
+#   "foo.bar.example.com, example.com"
+DOMAINS=""
